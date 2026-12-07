@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>F12 Production</title>
-<meta name="claude:search" content="Portfolio website for F12 Production Studio, a photography and film studio in the UAE. Visitors watch two film projects, a caravan workshop commercial and the Al Dhaid bridge opening, browse event, equestrian, architecture and portrait photography by category, and see services and contact. Dark cinematic layout with copper accents, in English and Arabic. A studio portfolio or showreel site.">
+<meta name="claude:search" content="Portfolio website for F12 Production Studio, a photography and film studio in the UAE. Visitors watch two film projects, a caravan workshop commercial and a Dubai World Cup 2026 race-night film, browse event, equestrian, architecture and portrait photography by category, and see services and contact. Dark cinematic layout with copper accents, in English and Arabic. A studio portfolio or showreel site.">
 <link rel="icon" href="media/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Inter:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
@@ -111,7 +111,8 @@ html[lang=ar] [data-en],html[lang=en] [data-ar]{display:none}
 .facts{list-style:none;margin:0;padding:0;font-size:14px;color:var(--mute)}
 .facts li{padding:8px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px}
 .facts b{color:var(--ink);font-weight:500;text-align:end}
-@media(max-width:820px){.proj.v,.proj.h{grid-template-columns:1fr}}
+.proj.v.r{grid-template-columns:minmax(0,5fr) minmax(0,4fr)}.proj.r .player{order:2}
+@media(max-width:820px){.proj.v,.proj.h,.proj.v.r{grid-template-columns:1fr}.proj.r .player{order:0}}
 </style>
 <section class="band films" id="films"><div class="wrap">
   <h2 class="h2"><span data-en>Films</span><span data-ar>الأفلام</span></h2>
@@ -130,15 +131,15 @@ html[lang=ar] [data-en],html[lang=en] [data-ar]{display:none}
     </div>
   </article>
 
-  <article class="proj h">
-    <div class="player"><video playsinline preload="metadata" poster="media/aldhaid-poster.jpg" src="media/aldhaid.mp4"></video><button class="go" type="button" aria-label="Play"><span>▶</span></button></div>
+  <article class="proj v r">
+    <div class="player"><video playsinline preload="metadata" poster="media/dwc2026-poster.jpg" src="media/dwc2026.mp4"></video><button class="go" type="button" aria-label="Play"><span>▶</span></button></div>
     <div>
-      <div class="meta"><span><span data-en>Event film</span><span data-ar>فيلم فعالية</span></span><span dir="ltr">00:17</span><span><span data-en>Aerial &amp; ground</span><span data-ar>جوي وأرضي</span></span></div>
-      <h3><span data-en>Al Dhaid Bridge opening.</span><span data-ar>افتتاح جسر الذيد.</span></h3>
-      <p><span data-en>Coverage of the opening of the Al Dhaid bridge in Sharjah, from the final works on the road to the first traffic across it.</span><span data-ar>تغطية افتتاح جسر الذيد في الشارقة، من الأعمال الأخيرة على الطريق إلى أول حركة مرور عليه.</span></p>
+      <div class="meta"><span><span data-en>Event film</span><span data-ar>فيلم فعالية</span></span><span dir="ltr">00:11</span><span><span data-en>Vertical 9:16</span><span data-ar>عمودي 9:16</span></span></div>
+      <h3><span data-en>Dubai World Cup 2026.</span><span data-ar>كأس دبي العالمي 2026.</span></h3>
+      <p><span data-en>Race night at Meydan — the horses, the riders and the moments after the finish line.</span><span data-ar>ليلة السباق في ميدان — الخيل والفرسان واللحظات بعد خط النهاية.</span></p>
       <ul class="facts">
-        <li><span data-en>Location</span><span data-ar>الموقع</span><b><span data-en>Al Dhaid, Sharjah</span><span data-ar>الذيد، الشارقة</span></b></li>
-        <li><span data-en>Our role</span><span data-ar>دورنا</span><b><span data-en>Video shooting · Editing</span><span data-ar>تصوير فيديو · مونتاج</span></b></li>
+        <li><span data-en>Event</span><span data-ar>الفعالية</span><b><span data-en>Dubai World Cup 2026</span><span data-ar>كأس دبي العالمي 2026</span></b></li>
+        <li><span data-en>Our role</span><span data-ar>دورنا</span><b><span data-en>Filming · Editing</span><span data-ar>تصوير · مونتاج</span></b></li>
       </ul>
     </div>
   </article>
